@@ -1,0 +1,12 @@
+{
+  "name": "school-live-azaan-relay",
+  "version": "1.0.0",
+  "description": "Cloud WebSocket audio relay for School Live Azaan",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
